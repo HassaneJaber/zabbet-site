@@ -227,11 +227,11 @@ button{font:inherit;cursor:pointer}
 <style>
 #about{background:var(--sand2)}
 .me{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:980px;margin:0 auto}
-.me img{width:100%;height:auto;display:block;border-radius:28px;background:#fff}
+.me img{width:calc(100% - 28px);height:auto;margin:14px;display:block;border-radius:50%;box-shadow:0 0 0 7px var(--sand2),0 0 0 13px var(--zaatar)}
 .me div{display:grid;gap:14px}
 .me .role{font-weight:600;color:var(--zaatar)}
 .me .bio{font-size:18px;max-width:34em}
-@media(max-width:640px){.me{grid-template-columns:minmax(0,1fr)}.me img{width:min(230px,70%)}}
+@media(max-width:640px){.me{grid-template-columns:minmax(0,1fr)}.me img{width:min(220px,66%);margin:14px auto}}
 </style>
 <section class="band" id="about">
  <div class="me">
