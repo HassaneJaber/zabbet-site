@@ -267,13 +267,13 @@ let ui='en';
 
 /* Booking demo: [patient's first line, [question, [choice, choice]] x3, closing line] */
 const talk={
- arabizi:{rtl:1,hi:'Marhaba, baddi e7jez maw3ad',q:[['أهلا وسهلا! أول زيارة إلك، أو جيت من قبل؟',['Awwal marra','Jit men abel']],['شو سبب الزيارة، باختصار؟',['Fa7es 3am','Metaba3et nata2ej']],['أي وقت بيناسبك أكتر؟',['Abel el doher','Ba3d el doher']]],end:'تمام، سجّلتها. السكريتيرة رح تتواصل معك لتأكيد الموعد.'},
- ar:{rtl:1,urtl:1,hi:'مرحبا، بدي إحجز موعد',q:[['أهلا وسهلا! أول زيارة إلك، أو جيت من قبل؟',['أول مرة','جيت من قبل']],['شو سبب الزيارة، باختصار؟',['فحص عام','متابعة نتائج']],['أي وقت بيناسبك أكتر؟',['قبل الضهر','بعد الضهر']]],end:'تمام، سجّلتها. السكريتيرة رح تتواصل معك لتأكيد الموعد.'},
- en:{hi:"Hi, I'd like an appointment",q:[['Welcome! Is this your first visit, or have you been here before?',['First visit','I came before']],['What is it about, in a few words?',['A check-up','My test results']],['Which time suits you best?',['Mornings','Afternoons']]],end:'All noted. The secretary will contact you to confirm the time.'},
- fr:{hi:'Bonjour, je voudrais un rendez-vous',q:[["Bienvenue ! C'est votre première visite, ou êtes-vous déjà venu ?",['Première visite','Déjà venu']],["C'est à quel sujet, en quelques mots ?",['Un contrôle',"Mes résultats"]],['Quel moment vous convient le mieux ?',['Le matin',"L'après-midi"]]],end:"C'est noté. La secrétaire vous contactera pour confirmer l'heure."}
+ arabizi:{rtl:1,hi:'Marhaba, baddi e7jez maw3ad',q:[['أهلا وسهلا! أول زيارة إلك، أو جيت من قبل؟',['Awwal marra','Jit men abel']],['شو سبب الزيارة، باختصار؟',['Fa7es 3am','Moteba3a']],['أي وقت بيناسبك أكتر؟',['Abel el doher','Ba3d el doher']]],end:'تمام، سجّلتها. السكريتيرة رح تتواصل معك لتأكيد الموعد.'},
+ ar:{rtl:1,urtl:1,hi:'مرحبا، بدي إحجز موعد',q:[['أهلا وسهلا! أول زيارة إلك، أو جيت من قبل؟',['أول مرة','جيت من قبل']],['شو سبب الزيارة، باختصار؟',['فحص عام','متابعة']],['أي وقت بيناسبك أكتر؟',['قبل الضهر','بعد الضهر']]],end:'تمام، سجّلتها. السكريتيرة رح تتواصل معك لتأكيد الموعد.'},
+ en:{hi:"Hi, I'd like an appointment",q:[['Welcome! Is this your first visit, or have you been here before?',['First visit','I came before']],['What is it about, in a few words?',['A check-up','A follow-up']],['Which time suits you best?',['Mornings','Afternoons']]],end:'All noted. The secretary will contact you to confirm the time.'},
+ fr:{hi:'Bonjour, je voudrais un rendez-vous',q:[["Bienvenue ! C'est votre première visite, ou êtes-vous déjà venu ?",['Première visite','Déjà venu']],["C'est à quel sujet, en quelques mots ?",['Un contrôle','Un suivi']],['Quel moment vous convient le mieux ?',['Le matin',"L'après-midi"]]],end:"C'est noté. La secrétaire vous contactera pour confirmer l'heure."}
 };
 /* What the secretary reads, in the page's language */
-const slip={en:[['First visit','Returning patient'],['General check-up','Follow-up on results'],['Morning','Afternoon']],ar:[['أول زيارة','مريض سابق'],['فحص عام','متابعة نتائج'],['قبل الضهر','بعد الضهر']]};
+const slip={en:[['First visit','Returning patient'],['General check-up','Follow-up'],['Morning','Afternoon']],ar:[['أول زيارة','مريض سابق'],['فحص عام','متابعة'],['قبل الضهر','بعد الضهر']]};
 const txt={
  en:{name:'Karim Haddad',wait:'Fills in as the patient answers.',done:'Complete. Ready to confirm.',again:'Start again',
   days:['Mon','Tue','Wed','Thu','Fri'],p:{K:'Karim',M:'Maya',J:'Jad',L:'Lea',O:'Omar',S:'Sara'},free:'free',
