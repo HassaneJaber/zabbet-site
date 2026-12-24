@@ -82,6 +82,7 @@ button{font:inherit;cursor:pointer}
    <nav>
     <a href="#team" data-ar="لفريقك">For your team</a>
     <a href="#build" data-ar="شو منعمل">What we build</a>
+    <a href="#about" data-ar="مين أنا">About</a>
     <a href="#contact" data-ar="تواصل معنا">Contact</a>
     <button id="lang" type="button" lang="ar">عربي</button>
    </nav>
@@ -224,6 +225,27 @@ button{font:inherit;cursor:pointer}
 </section>
 
 <style>
+#about{background:var(--sand2)}
+.me{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:980px;margin:0 auto}
+.me img{width:100%;height:auto;display:block;border-radius:28px;background:#fff}
+.me div{display:grid;gap:14px}
+.me .role{font-weight:600;color:var(--zaatar)}
+.me .bio{font-size:18px;max-width:34em}
+@media(max-width:640px){.me{grid-template-columns:minmax(0,1fr)}.me img{width:min(230px,70%)}}
+</style>
+<section class="band" id="about">
+ <div class="me">
+  <img src="hassane.jpg" width="525" height="675" alt="Hassane Jaber" loading="lazy">
+  <div>
+   <h2 data-ar="حسّان جابر">Hassane Jaber</h2>
+   <p class="role" data-ar="مؤسس Zabbet">Founder of Zabbet</p>
+   <p class="bio" data-ar="أنا طالب هندسة كمبيوتر بالجامعة اللبنانية الأميركية، وبعمل مساعدين بالذكاء الاصطناعي للعيادات بلبنان. بقعد مع الحكيم والسكريتيرة، بشوف كيف بيمشي نهارهن عن جد، وببني على هالأساس.">I'm a Computer Engineering student at LAU, and I build AI assistants for clinics in Lebanon. I sit with the doctor and the secretary, see how their day really runs, and build around that.</p>
+   <p class="bio" data-ar="وبعلّم برمجة من سنة 2024، يعني رح إشرحلك كل شي ببساطة. لما تبعت لـ&nbsp;Zabbet، عم تحكي معي أنا.">I've also taught coding since 2024, so I'll explain everything in plain words. When you message Zabbet, you're talking to me.</p>
+  </div>
+ </div>
+</section>
+
+<style>
 #contact{background:var(--saffron)}
 #contact .split{align-items:end}
 #contact .who{display:grid;gap:14px;max-width:32em}
@@ -241,7 +263,7 @@ footer nav a{padding:10px 0;color:var(--sand)}
  <div class="in split">
   <div class="who">
    <h2 data-ar="خبّرنا شو بدّك تظبّط.">Tell us what you'd like sorted out.</h2>
-   <p data-ar="أنا حسان جابر، مؤسس Zabbet وطالب هندسة كمبيوتر بالجامعة اللبنانية الأميركية. رح تحكي معي أنا مباشرة.">I'm Hassane Jaber, founder of Zabbet and a Computer Engineering student at LAU. You'll be talking to me directly.</p>
+   <p data-ar="اكتبلنا بالعربي، بالإنكليزي أو بالفرنسي.">Write to us in Arabic, English or French.</p>
   </div>
   <div class="reach">
    <a class="btn" data-wa href="https://wa.me/96181036214"><span data-ar="واتساب">WhatsApp</span><bdi dir="ltr">+961 81 036 214</bdi></a>
@@ -284,7 +306,7 @@ const txt={
   days:['تنين','تلاتا','أربعا','خميس','جمعة'],p:{K:'كريم',M:'مايا',J:'جاد',L:'ليا',O:'عمر',S:'سارة'},free:'فاضي',
   ask:'تمام. شلنا كريم من الخميس الساعة 4:00. مايا ناطرة وقت هالأسبوع، وجاد فيه ينتقل من الجمعة.',maya:'عطيه لمايا',jad:'عطيه لجاد',
   okM:'مايا صارت الخميس الساعة 4:00. رسالة الواتساب جاهزة للإرسال.',okJ:'جاد انتقل للخميس الساعة 4:00، وصار الجمعة الساعة 5:00 فاضي. رسالة الواتساب جاهزة للإرسال.',undo:'رجوع',
-  title:'Zabbet - مساعدين بالذكاء الاصطناعي',btn:'English',wa:'مرحبا حسان، شفت موقع Zabbet وبدي أعرف أكتر.'}
+  title:'Zabbet - مساعدين بالذكاء الاصطناعي',btn:'English',wa:'مرحبا حسّان، شفت موقع Zabbet وبدي أعرف أكتر.'}
 };
 
 let lang='arabizi',got=[];
